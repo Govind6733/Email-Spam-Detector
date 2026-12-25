@@ -1,0 +1,62 @@
+# Email Spam Detector Using Machine Learning
+
+## 1. Introduction
+Email spam detection is a machine-learning application that identifies unwanted or suspicious emails and separates them from legitimate emails.
+
+## 2. Project Objective
+- Build an email classification system.
+- Identify spam and legitimate emails.
+- Understand basic machine-learning concepts.
+- Learn how suspicious email indicators help cybersecurity analysts.
+
+## 3. Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- TF-IDF Vectorizer
+- Multinomial Naive Bayes
+- Joblib
+
+## 4. Dataset
+The project uses a sample dataset containing 60 labelled emails with two columns:
+- label
+- text
+
+Labels include spam and ham.
+
+## 5. Methodology
+1. Load the dataset.
+2. Split the dataset into training and testing sets.
+3. Apply TF-IDF vectorization.
+4. Train the Multinomial Naive Bayes classifier.
+5. Evaluate the model.
+6. Save the trained model.
+7. Predict new email messages.
+
+## 6. Implementation
+The project provides command-line operations for model training and email prediction.
+
+It also uses rule-based indicators to identify suspicious links, excessive capital letters, urgency language and credential-related words.
+
+## 7. Testing
+Include actual spam and legitimate email test cases and their outputs.
+
+## 8. Results
+Add the actual precision, recall, F1-score, confusion matrix and accuracy from your training output.
+
+## 9. Limitations
+- Small sample dataset.
+- Analyses email body text only.
+- Does not inspect email headers.
+- Does not verify actual URL reputation.
+- Does not inspect attachments.
+
+## 10. Conclusion
+This project demonstrates a basic machine-learning approach to email spam classification and introduces cybersecurity concepts related to phishing and suspicious email analysis.
+
+## 11. Future Improvements
+- Add email header analysis.
+- Add SPF, DKIM and DMARC checks.
+- Add URL reputation checking.
+- Use larger datasets.
+- Build a Streamlit dashboard.
